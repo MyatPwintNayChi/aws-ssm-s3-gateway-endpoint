@@ -1,0 +1,14 @@
+# Terraform generated files
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+*.tfplan
+
+# Packer cache and generated manifest
+packer_cache/
+packer-manifest.json
+
+# macOS metadata
+.DS_Store
